@@ -1,0 +1,11 @@
+# ✦ ᴄʀᴇᴅɪᴛ: @DESIBOTZ
+# ✦ ᴅᴇᴠᴇʟᴏᴘᴇʀ: @sheffysamra1bot
+# ➜ ᴘʟᴇᴀsᴇ ᴅᴏ ɴᴏᴛ ᴄʜᴀɴɢᴇ ᴄʀᴇᴅɪᴛ
+kurigram
+motor
+dnspython
+psutil
+TgCrypto
+Pillow
+aiohttp
+requests

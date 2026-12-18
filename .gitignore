@@ -1,0 +1,8 @@
+# ✦ ᴄʀᴇᴅɪᴛ: @DESIBOTZ
+# ✦ ᴅᴇᴠᴇʟᴏᴘᴇʀ: @sheffysamra1bot
+# ➜ ᴘʟᴇᴀsᴇ ᴅᴏ ɴᴏᴛ ᴄʜᴀɴɢᴇ ᴄʀᴇᴅɪᴛ
+__pycache__/
+*.pyc
+.bot_session
+*.session
+.env
